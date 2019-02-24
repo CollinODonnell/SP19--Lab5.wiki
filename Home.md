@@ -53,14 +53,16 @@ Discussion of procedures and Challenges
 
 Discussion Of results
 
-This code is showing us how to read analog input from the physical world using a potentiometer.
+This code is showing us how to read analog input from the physical world using a potentiometer (Part 3).
 <img width="521" alt="screen shot 2019-02-20 at 3 08 22 pm" src="https://user-images.githubusercontent.com/46762563/53305433-94b56b00-384f-11e9-970c-679aadf0b26f.png">
 
-
+The next picture shows the code to read 2 inputs and then display 2 outputs (PART 5).
 <img width="411" alt="screen shot 2019-02-20 at 3 29 32 pm" src="https://user-images.githubusercontent.com/46762563/53305434-94b56b00-384f-11e9-935d-2acd91c3ff55.png">
 
+The next image shows the code for setting up the button switch with the the arduino (Part 6).
 <img width="505" alt="screen shot 2019-02-20 at 4 03 57 pm" src="https://user-images.githubusercontent.com/46762563/53305435-94b56b00-384f-11e9-9c88-457c587b5111.png">
 
+ This code shows how to read an analog input pin, map the result to a range from 0 to 255, use that result to set the pulse width modulation (PWM) of an output pin to dim or brighten an LED and print the values on the serial monitor (Part 8).
 <img width="626" alt="screen shot 2019-02-20 at 4 26 11 pm" src="https://user-images.githubusercontent.com/46762563/53305436-94b56b00-384f-11e9-90cd-220b4f1cefe9.png">
 
 
