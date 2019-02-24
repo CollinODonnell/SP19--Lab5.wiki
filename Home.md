@@ -46,14 +46,15 @@ No data collected, schematic approved by Robby.
 
 
 **Lab Questions**
+-Describe main sections of an arduino program.
 
-Lab Schematic Diagrams
+-Lab Schematic Diagrams
 
-Discussion of procedures and Challenges
+-Discussion of procedures and Challenges
 
-Discussion Of results
+-Discussion Of results
 
-This code is showing us how to read analog input from the physical world using a potentiometer (Part 3).
+This code is showing us how to read analog input from the physical world using a potentiometer(Part 3).
 <img width="521" alt="screen shot 2019-02-20 at 3 08 22 pm" src="https://user-images.githubusercontent.com/46762563/53305433-94b56b00-384f-11e9-970c-679aadf0b26f.png">
 
 The next picture shows the code to read 2 inputs and then display 2 outputs (PART 5).
@@ -67,6 +68,6 @@ The next image shows the code for setting up the button switch with the the ardu
 
 
 **Discussion**
-During this lab, we gained a lot of experience with learning the differences between online circuit simulators and physically building the circuits. We obtained lots of data that was very close to the simulation data, however, we also gathered data that was deviated excessively. We determined these differences to be due to errors in the materials, as well as errors while measuring and/or building the circuits. Once we problem solved a couple times, we managed to get data closer to our simulated values. We also learned new valuable skills regarding how to use potentiometers and where to place them in circuits so that they are effective. 
+
 
 
