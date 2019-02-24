@@ -53,7 +53,9 @@ Discussion of procedures and Challenges
 
 Discussion Of results
 
+This code is showing us how to read analog input from the physical world using a potentiometer.
 <img width="521" alt="screen shot 2019-02-20 at 3 08 22 pm" src="https://user-images.githubusercontent.com/46762563/53305433-94b56b00-384f-11e9-970c-679aadf0b26f.png">
+
 
 <img width="411" alt="screen shot 2019-02-20 at 3 29 32 pm" src="https://user-images.githubusercontent.com/46762563/53305434-94b56b00-384f-11e9-935d-2acd91c3ff55.png">
 
