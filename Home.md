@@ -33,7 +33,10 @@ Step 3.) Once a circuit is verified by the TA, build the next circuit
 
 **Test Equipment**
 
-Same as Materials
+<img width="521" alt="screen shot 2019-02-20 at 3 08 22 pm" src="https://user-images.githubusercontent.com/46762563/53305316-38058080-384e-11e9-90b9-91120e535d28.png">
+<img width="411" alt="screen shot 2019-02-20 at 3 29 32 pm" src="https://user-images.githubusercontent.com/46762563/53305317-38058080-384e-11e9-803d-c8c7a8c20427.png">
+<img width="505" alt="screen shot 2019-02-20 at 4 03 57 pm" src="https://user-images.githubusercontent.com/46762563/53305318-38058080-384e-11e9-8317-b8d17504c9af.png">
+<img width="626" alt="screen shot 2019-02-20 at 4 26 11 pm" src="https://user-images.githubusercontent.com/46762563/53305319-38058080-384e-11e9-8652-7faf59dfb33e.png">
 
 **Test Procedures** 
 
