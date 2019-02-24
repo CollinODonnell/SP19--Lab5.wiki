@@ -53,13 +53,7 @@ Discussion of procedures and Challenges
 
 Discussion Of results
 
-<img width="521" alt="screen shot 2019-02-20 at 3 08 22 pm" src="https://user-images.githubusercontent.com/46762563/53305316-38058080-384e-11e9-90b9-91120e535d28.png">
 
-<img width="411" alt="screen shot 2019-02-20 at 3 29 32 pm" src="https://user-images.githubusercontent.com/46762563/53305317-38058080-384e-11e9-803d-c8c7a8c20427.png">
-
-<img width="505" alt="screen shot 2019-02-20 at 4 03 57 pm" src="https://user-images.githubusercontent.com/46762563/53305318-38058080-384e-11e9-8317-b8d17504c9af.png">
-
-<img width="626" alt="screen shot 2019-02-20 at 4 26 11 pm" src="https://user-images.githubusercontent.com/46762563/53305319-38058080-384e-11e9-8652-7faf59dfb33e.png">
 
 **Discussion**
 During this lab, we gained a lot of experience with learning the differences between online circuit simulators and physically building the circuits. We obtained lots of data that was very close to the simulation data, however, we also gathered data that was deviated excessively. We determined these differences to be due to errors in the materials, as well as errors while measuring and/or building the circuits. Once we problem solved a couple times, we managed to get data closer to our simulated values. We also learned new valuable skills regarding how to use potentiometers and where to place them in circuits so that they are effective. 
