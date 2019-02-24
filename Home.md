@@ -53,6 +53,13 @@ Discussion of procedures and Challenges
 
 Discussion Of results
 
+<img width="521" alt="screen shot 2019-02-20 at 3 08 22 pm" src="https://user-images.githubusercontent.com/46762563/53305433-94b56b00-384f-11e9-970c-679aadf0b26f.png">
+
+<img width="411" alt="screen shot 2019-02-20 at 3 29 32 pm" src="https://user-images.githubusercontent.com/46762563/53305434-94b56b00-384f-11e9-935d-2acd91c3ff55.png">
+
+<img width="505" alt="screen shot 2019-02-20 at 4 03 57 pm" src="https://user-images.githubusercontent.com/46762563/53305435-94b56b00-384f-11e9-9c88-457c587b5111.png">
+
+<img width="626" alt="screen shot 2019-02-20 at 4 26 11 pm" src="https://user-images.githubusercontent.com/46762563/53305436-94b56b00-384f-11e9-90cd-220b4f1cefe9.png">
 
 
 **Discussion**
