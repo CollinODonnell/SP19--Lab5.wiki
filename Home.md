@@ -50,6 +50,13 @@ No data collected, schematic approved by Robby.
 
 -Lab Schematic Diagrams
 
+![img_1415](https://user-images.githubusercontent.com/46762563/53305654-10b0b280-3852-11e9-824a-b6da93ec7227.jpeg)
+![img_1416](https://user-images.githubusercontent.com/46762563/53305655-10b0b280-3852-11e9-8bb3-d13061334f72.jpeg)
+![img_1417](https://user-images.githubusercontent.com/46762563/53305656-10b0b280-3852-11e9-9436-ca20bbab7313.jpeg)
+![img_1418](https://user-images.githubusercontent.com/46762563/53305657-10b0b280-3852-11e9-95ac-7eefc720cd44.jpeg)
+![img_1420](https://user-images.githubusercontent.com/46762563/53305658-11494900-3852-11e9-92cb-fa47e556045b.jpeg)
+
+
 -Discussion of procedures and Challenges
 
 -Discussion Of results
