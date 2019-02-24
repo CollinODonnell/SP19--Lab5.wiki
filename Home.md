@@ -33,10 +33,7 @@ Step 3.) Once a circuit is verified by the TA, build the next circuit
 
 **Test Equipment**
 
-<img width="521" alt="screen shot 2019-02-20 at 3 08 22 pm" src="https://user-images.githubusercontent.com/46762563/53305316-38058080-384e-11e9-90b9-91120e535d28.png">
-<img width="411" alt="screen shot 2019-02-20 at 3 29 32 pm" src="https://user-images.githubusercontent.com/46762563/53305317-38058080-384e-11e9-803d-c8c7a8c20427.png">
-<img width="505" alt="screen shot 2019-02-20 at 4 03 57 pm" src="https://user-images.githubusercontent.com/46762563/53305318-38058080-384e-11e9-8317-b8d17504c9af.png">
-<img width="626" alt="screen shot 2019-02-20 at 4 26 11 pm" src="https://user-images.githubusercontent.com/46762563/53305319-38058080-384e-11e9-8652-7faf59dfb33e.png">
+Same as materials
 
 **Test Procedures** 
 
@@ -49,19 +46,12 @@ No data collected, schematic approved by Robby.
 
 
 **Lab Questions**
-1.)  I1=I2+I5
-      I4+I2=I5
-      I5=I6+I7
-      
-2.) Vr8+Vr7=Vr6
-      Vr4=Vr5+Vr6
-      
-3.) There is a difference in voltage in some branches due to the voltage divider rule.
 
-4-6.)
+Lab Schematic Diagrams
 
-7.) No it will not work because the max allowable current is 1.4*10^-4.
+Discussion of procedures and Challenges
 
+Discussion Of results
 
 
 **Discussion**
