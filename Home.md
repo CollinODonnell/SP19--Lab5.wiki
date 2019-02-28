@@ -48,6 +48,14 @@ No data collected, schematic approved by Robby.
 **Lab Questions**
 -Describe main sections of an arduino program.
 
+Each Arduino program has three main parts:
+
+1. variable declaration section
+2. setup section
+3. loop section
+
+These sections are analogous to the ingredient list (variable declaration), preparation steps (setup), and cooking steps (loop) in a recipe
+
 -Lab Schematic Diagrams
 
 ![img_1415](https://user-images.githubusercontent.com/46762563/53305654-10b0b280-3852-11e9-824a-b6da93ec7227.jpeg)
@@ -58,6 +66,8 @@ No data collected, schematic approved by Robby.
 
 
 -Discussion of procedures and Challenges
+
+The only challenges we had was ensuring our wires were properly inserted as to make sure they receive to correct signal. Other than this, we had to manipulate different pieces of code, which was challenging at first but we quickly caught on. 
 
 -Discussion Of results
 
@@ -76,5 +86,5 @@ The next image shows the code for setting up the button switch with the the ardu
 
 **Discussion**
 
-
+During this lab, we were able to familiarize ourselves with different coding phrases on Arduino. We worked through multiple code examples manipulating them in order to achieve our desired outcome. This wad very useful in beginning to understand how to write simple codes which we will then use pieces of in order to formulate programs in future labs and future courses. 
 
