@@ -86,7 +86,7 @@ The next image shows the code for setting up the button switch with the the ardu
 
 **Discussion**
 
-During this lab, we were able to familiarize ourselves with different coding phrases on Arduino. We worked through multiple code examples manipulating them in order to achieve our desired outcome. This wad very useful in beginning to understand how to write simple codes which we will then use pieces of in order to formulate programs in future labs and future courses. 
+During this lab, we were able to familiarize ourselves with different coding phrases on Arduino. We worked through multiple code examples manipulating them in order to achieve our desired outcome. This wad very useful in beginning to understand how to write simple codes which we will then use pieces of in order to formulate programs in future labs and future courses. We also became more familiar with how to look at a schematic of a circuit and be able to build the same thing on our breadboards. 
 
 
 **Sources**
