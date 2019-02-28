@@ -88,3 +88,7 @@ The next image shows the code for setting up the button switch with the the ardu
 
 During this lab, we were able to familiarize ourselves with different coding phrases on Arduino. We worked through multiple code examples manipulating them in order to achieve our desired outcome. This wad very useful in beginning to understand how to write simple codes which we will then use pieces of in order to formulate programs in future labs and future courses. 
 
+
+**Sources**
+
+http://sewelectric.org/diy-projects/3-programming-your-lilypad/arduino-program-structure/
